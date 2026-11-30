@@ -1,0 +1,74 @@
+{
+  "model_version": "1.0",
+  "created": "2026-11-29",
+  "model": "Logistic regression (L2, C=0.3)",
+  "features": [
+    "baseline_sbp",
+    "Age",
+    "lactate",
+    "p_catecholamine",
+    "diuretics",
+    "preintub_sepsis",
+    "preintub_hypovol_shock",
+    "reason_shock",
+    "reason_resp_fail",
+    "reason_cardiac_arrest"
+  ],
+  "numeric_features": [
+    "baseline_sbp",
+    "Age",
+    "lactate"
+  ],
+  "binary_features": [
+    "p_catecholamine",
+    "diuretics",
+    "preintub_sepsis",
+    "preintub_hypovol_shock",
+    "reason_shock",
+    "reason_resp_fail",
+    "reason_cardiac_arrest"
+  ],
+  "required_inputs": [
+    "Age",
+    "baseline_sbp"
+  ],
+  "optional_inputs": [
+    "lactate",
+    "p_catecholamine",
+    "diuretics",
+    "preintub_sepsis",
+    "preintub_hypovol_shock"
+  ],
+  "checkbox_inputs": [
+    "reason_shock",
+    "reason_resp_fail",
+    "reason_cardiac_arrest"
+  ],
+  "warn_if_unknown_at_least": 3,
+  "warn_if_unknown_any_of": [
+    "p_catecholamine",
+    "diuretics"
+  ],
+  "input_ranges_in_training_data": {
+    "baseline_sbp": [
+      48.0,
+      257.0
+    ],
+    "Age": [
+      18.0,
+      100.0
+    ],
+    "lactate": [
+      0.1,
+      19.2
+    ]
+  },
+  "cv_auroc": 0.72,
+  "test_auroc": 0.768,
+  "test_auroc_95ci": [
+    0.696,
+    0.834
+  ],
+  "training_patients": 747,
+  "random_seed": 42
+}
